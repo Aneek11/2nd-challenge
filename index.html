@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGE Checker</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+ 
+
+
+  
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      
+      <form class="fields" onsubmit="return false">
+
+        <div class="field">
+
+          <label for="day">DAY</label>
+          <input id="day" type="text" inputmode="numeric" placeholder="DD" maxlength="2" />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+
+          <label for="month">MONTH</label>
+          <input id="month" type="text" inputmode="numeric" placeholder="MM" maxlength="2" />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+
+          <label for="birthday">YEAR</label>
+         
+          <input id="birthday" type="text" inputmode="numeric" placeholder="YYYY" maxlength="4" />
+          <small class="error"></small>
+        </div>
+
+      </form>
+
+      <div class="divider">
+        <hr>
+
+        <button id="calculateBtn" class="fab" aria-label="Calculate">
+
+       <img src="assets/icon-arrow.svg" alt="icon">
+
+        </button>
+      </div>
+
+      <div class="output">
+  <p><span id="years-num" class="num">--</span> <strong>years</strong></p>
+  <p><span id="months-num" class="num">--</span> <strong>months</strong></p>
+  <p><span id="days-num" class="num">--</span> <strong>days</strong></p>
+</div>
+
+
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
